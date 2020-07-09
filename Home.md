@@ -3,4 +3,4 @@ The following is all the documentation and tutorials you should need to get the 
 
 # Tutorials
 ### **Setup**
-- [Plan (Player Analytics) Setup]()
+- [Plan (Player Analytics) Setup](https://github.com/Dinoosawruss/StatMC/wiki/Plan-(Player-Analytics-Setup))
